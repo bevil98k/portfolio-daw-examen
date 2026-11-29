@@ -1,2 +1,1 @@
-# Portfolio Profesional - Rama Desarrollo
-## Contacto : antonioverez@gmail.com
+- Email:  antonioverez@gmail.com
